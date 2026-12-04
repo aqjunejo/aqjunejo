@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Abdul Qadeer Junejo</h1>
+<h1 align="center"> hey , I'm Abdul Qadeer Junejo</h1>
 <h3 align="center">Frontend Developer | Building clean, responsive & user-friendly web experiences</h3>
 
 <p align="center">
